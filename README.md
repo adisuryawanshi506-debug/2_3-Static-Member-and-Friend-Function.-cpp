@@ -1,0 +1,1 @@
+# 2_3-Static-Member-and-Friend-Function.-cpp
